@@ -1,0 +1,11 @@
+# Secrets - never commit these
+.env
+
+# Generated data
+fred_data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

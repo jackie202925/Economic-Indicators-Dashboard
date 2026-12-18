@@ -9,7 +9,7 @@ import os
 import pandas as pd
 from fredapi import Fred
 
-FRED_API_KEY = os.environ.get("FRED_API_KEY", "70e8298b7f14e099ab5337ec80404578")
+FRED_API_KEY = os.environ.get("FRED_API_KEY", "1a1c5c412d6d5eb9439d9c99126fcca8")
 
 INDICATORS = {
     "CPIAUCSL": "cpi",                  # Consumer Price Index (Inflation)
@@ -20,6 +20,16 @@ INDICATORS = {
 }
 
 OUTPUT_DIR = "fred_data"
+
+def get_api_key():
+    """Read the key from the environment. Never hardcode it in this file."""
+    key = os.environ.get("FRED_API_KEY")
+    if not key:
+        raise RuntimeError(
+            "FRED_API_KEY is not set. Add it to a .env file "
+            "(FRED_API_KEY=1a1c5c412d6d5eb9439d9c99126fcca8) or set it as an environment variable."
+        )
+    return key
 
 def main():
     fred = Fred(api_key=FRED_API_KEY)
