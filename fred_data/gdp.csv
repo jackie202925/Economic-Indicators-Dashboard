@@ -1,323 +1,320 @@
-date,series_id,indicator,value
-1946-01-01,GDP,gdp,
-1946-04-01,GDP,gdp,
-1946-07-01,GDP,gdp,
-1946-10-01,GDP,gdp,
-1947-01-01,GDP,gdp,243.164
-1947-04-01,GDP,gdp,245.968
-1947-07-01,GDP,gdp,249.585
-1947-10-01,GDP,gdp,259.745
-1948-01-01,GDP,gdp,265.742
-1948-04-01,GDP,gdp,272.567
-1948-07-01,GDP,gdp,279.196
-1948-10-01,GDP,gdp,280.366
-1949-01-01,GDP,gdp,275.034
-1949-04-01,GDP,gdp,271.351
-1949-07-01,GDP,gdp,272.889
-1949-10-01,GDP,gdp,270.627
-1950-01-01,GDP,gdp,280.828
-1950-04-01,GDP,gdp,290.383
-1950-07-01,GDP,gdp,308.153
-1950-10-01,GDP,gdp,319.945
-1951-01-01,GDP,gdp,336.0
-1951-04-01,GDP,gdp,344.09
-1951-07-01,GDP,gdp,351.385
-1951-10-01,GDP,gdp,356.178
-1952-01-01,GDP,gdp,359.82
-1952-04-01,GDP,gdp,361.03
-1952-07-01,GDP,gdp,367.701
-1952-10-01,GDP,gdp,380.812
-1953-01-01,GDP,gdp,387.98
-1953-04-01,GDP,gdp,391.749
-1953-07-01,GDP,gdp,391.171
-1953-10-01,GDP,gdp,385.97
-1954-01-01,GDP,gdp,385.345
-1954-04-01,GDP,gdp,386.121
-1954-07-01,GDP,gdp,390.996
-1954-10-01,GDP,gdp,399.734
-1955-01-01,GDP,gdp,413.073
-1955-04-01,GDP,gdp,421.532
-1955-07-01,GDP,gdp,430.221
-1955-10-01,GDP,gdp,437.092
-1956-01-01,GDP,gdp,439.746
-1956-04-01,GDP,gdp,446.01
-1956-07-01,GDP,gdp,451.191
-1956-10-01,GDP,gdp,460.463
-1957-01-01,GDP,gdp,469.779
-1957-04-01,GDP,gdp,472.025
-1957-07-01,GDP,gdp,479.49
-1957-10-01,GDP,gdp,474.864
-1958-01-01,GDP,gdp,467.54
-1958-04-01,GDP,gdp,471.978
-1958-07-01,GDP,gdp,485.841
-1958-10-01,GDP,gdp,499.555
-1959-01-01,GDP,gdp,510.33
-1959-04-01,GDP,gdp,522.653
-1959-07-01,GDP,gdp,525.034
-1959-10-01,GDP,gdp,528.6
-1960-01-01,GDP,gdp,542.648
-1960-04-01,GDP,gdp,541.08
-1960-07-01,GDP,gdp,545.604
-1960-10-01,GDP,gdp,540.197
-1961-01-01,GDP,gdp,545.018
-1961-04-01,GDP,gdp,555.545
-1961-07-01,GDP,gdp,567.664
-1961-10-01,GDP,gdp,580.612
-1962-01-01,GDP,gdp,594.013
-1962-04-01,GDP,gdp,600.366
-1962-07-01,GDP,gdp,609.027
-1962-10-01,GDP,gdp,612.28
-1963-01-01,GDP,gdp,621.672
-1963-04-01,GDP,gdp,629.752
-1963-07-01,GDP,gdp,644.444
-1963-10-01,GDP,gdp,653.938
-1964-01-01,GDP,gdp,669.822
-1964-04-01,GDP,gdp,678.674
-1964-07-01,GDP,gdp,692.031
-1964-10-01,GDP,gdp,697.319
-1965-01-01,GDP,gdp,717.79
-1965-04-01,GDP,gdp,730.191
-1965-07-01,GDP,gdp,749.323
-1965-10-01,GDP,gdp,771.857
-1966-01-01,GDP,gdp,795.734
-1966-04-01,GDP,gdp,804.981
-1966-07-01,GDP,gdp,819.638
-1966-10-01,GDP,gdp,833.302
-1967-01-01,GDP,gdp,844.17
-1967-04-01,GDP,gdp,848.983
-1967-07-01,GDP,gdp,865.233
-1967-10-01,GDP,gdp,881.439
-1968-01-01,GDP,gdp,909.387
-1968-04-01,GDP,gdp,934.344
-1968-07-01,GDP,gdp,950.825
-1968-10-01,GDP,gdp,968.03
-1969-01-01,GDP,gdp,993.337
-1969-04-01,GDP,gdp,1009.02
-1969-07-01,GDP,gdp,1029.956
-1969-10-01,GDP,gdp,1038.147
-1970-01-01,GDP,gdp,1051.2
-1970-04-01,GDP,gdp,1067.375
-1970-07-01,GDP,gdp,1086.059
-1970-10-01,GDP,gdp,1088.608
-1971-01-01,GDP,gdp,1135.156
-1971-04-01,GDP,gdp,1156.271
-1971-07-01,GDP,gdp,1177.675
-1971-10-01,GDP,gdp,1190.297
-1972-01-01,GDP,gdp,1230.609
-1972-04-01,GDP,gdp,1266.369
-1972-07-01,GDP,gdp,1290.566
-1972-10-01,GDP,gdp,1328.904
-1973-01-01,GDP,gdp,1377.49
-1973-04-01,GDP,gdp,1413.887
-1973-07-01,GDP,gdp,1433.838
-1973-10-01,GDP,gdp,1476.289
-1974-01-01,GDP,gdp,1491.209
-1974-04-01,GDP,gdp,1530.056
-1974-07-01,GDP,gdp,1560.026
-1974-10-01,GDP,gdp,1599.679
-1975-01-01,GDP,gdp,1616.116
-1975-04-01,GDP,gdp,1651.853
-1975-07-01,GDP,gdp,1709.82
-1975-10-01,GDP,gdp,1761.831
-1976-01-01,GDP,gdp,1820.487
-1976-04-01,GDP,gdp,1852.332
-1976-07-01,GDP,gdp,1886.558
-1976-10-01,GDP,gdp,1934.273
-1977-01-01,GDP,gdp,1988.648
-1977-04-01,GDP,gdp,2055.909
-1977-07-01,GDP,gdp,2118.473
-1977-10-01,GDP,gdp,2164.27
-1978-01-01,GDP,gdp,2202.76
-1978-04-01,GDP,gdp,2331.633
-1978-07-01,GDP,gdp,2395.053
-1978-10-01,GDP,gdp,2476.949
-1979-01-01,GDP,gdp,2526.61
-1979-04-01,GDP,gdp,2591.247
-1979-07-01,GDP,gdp,2667.565
-1979-10-01,GDP,gdp,2723.883
-1980-01-01,GDP,gdp,2789.842
-1980-04-01,GDP,gdp,2797.352
-1980-07-01,GDP,gdp,2856.483
-1980-10-01,GDP,gdp,2985.557
-1981-01-01,GDP,gdp,3124.206
-1981-04-01,GDP,gdp,3162.532
-1981-07-01,GDP,gdp,3260.609
-1981-10-01,GDP,gdp,3280.818
-1982-01-01,GDP,gdp,3274.302
-1982-04-01,GDP,gdp,3331.972
-1982-07-01,GDP,gdp,3366.322
-1982-10-01,GDP,gdp,3402.561
-1983-01-01,GDP,gdp,3473.413
-1983-04-01,GDP,gdp,3578.848
-1983-07-01,GDP,gdp,3689.179
-1983-10-01,GDP,gdp,3794.706
-1984-01-01,GDP,gdp,3908.054
-1984-04-01,GDP,gdp,4009.601
-1984-07-01,GDP,gdp,4084.25
-1984-10-01,GDP,gdp,4148.551
-1985-01-01,GDP,gdp,4230.168
-1985-04-01,GDP,gdp,4294.887
-1985-07-01,GDP,gdp,4386.773
-1985-10-01,GDP,gdp,4444.094
-1986-01-01,GDP,gdp,4507.894
-1986-04-01,GDP,gdp,4545.34
-1986-07-01,GDP,gdp,4607.669
-1986-10-01,GDP,gdp,4657.627
-1987-01-01,GDP,gdp,4722.156
-1987-04-01,GDP,gdp,4806.16
-1987-07-01,GDP,gdp,4884.555
-1987-10-01,GDP,gdp,5007.994
-1988-01-01,GDP,gdp,5073.372
-1988-04-01,GDP,gdp,5190.036
-1988-07-01,GDP,gdp,5282.835
-1988-10-01,GDP,gdp,5399.509
-1989-01-01,GDP,gdp,5511.253
-1989-04-01,GDP,gdp,5612.463
-1989-07-01,GDP,gdp,5695.365
-1989-10-01,GDP,gdp,5747.237
-1990-01-01,GDP,gdp,5872.701
-1990-04-01,GDP,gdp,5960.028
-1990-07-01,GDP,gdp,6015.116
-1990-10-01,GDP,gdp,6004.733
-1991-01-01,GDP,gdp,6035.178
-1991-04-01,GDP,gdp,6126.862
-1991-07-01,GDP,gdp,6205.937
-1991-10-01,GDP,gdp,6264.54
-1992-01-01,GDP,gdp,6363.102
-1992-04-01,GDP,gdp,6470.763
-1992-07-01,GDP,gdp,6566.641
-1992-10-01,GDP,gdp,6680.803
-1993-01-01,GDP,gdp,6729.459
-1993-04-01,GDP,gdp,6808.939
-1993-07-01,GDP,gdp,6882.098
-1993-10-01,GDP,gdp,7013.738
-1994-01-01,GDP,gdp,7115.652
-1994-04-01,GDP,gdp,7246.931
-1994-07-01,GDP,gdp,7331.075
-1994-10-01,GDP,gdp,7455.288
-1995-01-01,GDP,gdp,7522.289
-1995-04-01,GDP,gdp,7580.997
-1995-07-01,GDP,gdp,7683.125
-1995-10-01,GDP,gdp,7772.586
-1996-01-01,GDP,gdp,7868.468
-1996-04-01,GDP,gdp,8032.84
-1996-07-01,GDP,gdp,8131.408
-1996-10-01,GDP,gdp,8259.771
-1997-01-01,GDP,gdp,8362.655
-1997-04-01,GDP,gdp,8518.825
-1997-07-01,GDP,gdp,8662.823
-1997-10-01,GDP,gdp,8765.907
-1998-01-01,GDP,gdp,8866.48
-1998-04-01,GDP,gdp,8969.699
-1998-07-01,GDP,gdp,9121.097
-1998-10-01,GDP,gdp,9293.991
-1999-01-01,GDP,gdp,9411.682
-1999-04-01,GDP,gdp,9526.21
-1999-07-01,GDP,gdp,9686.626
-1999-10-01,GDP,gdp,9900.169
-2000-01-01,GDP,gdp,10002.179
-2000-04-01,GDP,gdp,10247.72
-2000-07-01,GDP,gdp,10318.165
-2000-10-01,GDP,gdp,10435.744
-2001-01-01,GDP,gdp,10470.231
-2001-04-01,GDP,gdp,10599.0
-2001-07-01,GDP,gdp,10598.02
-2001-10-01,GDP,gdp,10660.465
-2002-01-01,GDP,gdp,10783.5
-2002-04-01,GDP,gdp,10887.46
-2002-07-01,GDP,gdp,10984.04
-2002-10-01,GDP,gdp,11061.433
-2003-01-01,GDP,gdp,11174.129
-2003-04-01,GDP,gdp,11312.766
-2003-07-01,GDP,gdp,11566.669
-2003-10-01,GDP,gdp,11772.234
-2004-01-01,GDP,gdp,11923.447
-2004-04-01,GDP,gdp,12112.815
-2004-07-01,GDP,gdp,12305.307
-2004-10-01,GDP,gdp,12527.214
-2005-01-01,GDP,gdp,12767.286
-2005-04-01,GDP,gdp,12922.656
-2005-07-01,GDP,gdp,13142.642
-2005-10-01,GDP,gdp,13324.204
-2006-01-01,GDP,gdp,13599.16
-2006-04-01,GDP,gdp,13753.424
-2006-07-01,GDP,gdp,13870.188
-2006-10-01,GDP,gdp,14039.56
-2007-01-01,GDP,gdp,14215.651
-2007-04-01,GDP,gdp,14402.082
-2007-07-01,GDP,gdp,14564.117
-2007-10-01,GDP,gdp,14715.058
-2008-01-01,GDP,gdp,14706.538
-2008-04-01,GDP,gdp,14865.701
-2008-07-01,GDP,gdp,14898.999
-2008-10-01,GDP,gdp,14608.209
-2009-01-01,GDP,gdp,14430.902
-2009-04-01,GDP,gdp,14381.236
-2009-07-01,GDP,gdp,14448.882
-2009-10-01,GDP,gdp,14651.249
-2010-01-01,GDP,gdp,14764.61
-2010-04-01,GDP,gdp,14980.193
-2010-07-01,GDP,gdp,15141.607
-2010-10-01,GDP,gdp,15309.474
-2011-01-01,GDP,gdp,15351.448
-2011-04-01,GDP,gdp,15557.539
-2011-07-01,GDP,gdp,15647.68
-2011-10-01,GDP,gdp,15842.259
-2012-01-01,GDP,gdp,16068.805
-2012-04-01,GDP,gdp,16207.115
-2012-07-01,GDP,gdp,16319.541
-2012-10-01,GDP,gdp,16420.419
-2013-01-01,GDP,gdp,16648.189
-2013-04-01,GDP,gdp,16728.687
-2013-07-01,GDP,gdp,16953.838
-2013-10-01,GDP,gdp,17192.019
-2014-01-01,GDP,gdp,17197.738
-2014-04-01,GDP,gdp,17518.508
-2014-07-01,GDP,gdp,17804.228
-2014-10-01,GDP,gdp,17912.079
-2015-01-01,GDP,gdp,18063.529
-2015-04-01,GDP,gdp,18279.784
-2015-07-01,GDP,gdp,18401.626
-2015-10-01,GDP,gdp,18435.137
-2016-01-01,GDP,gdp,18525.933
-2016-04-01,GDP,gdp,18711.702
-2016-07-01,GDP,gdp,18892.639
-2016-10-01,GDP,gdp,19089.379
-2017-01-01,GDP,gdp,19280.084
-2017-04-01,GDP,gdp,19438.643
-2017-07-01,GDP,gdp,19692.595
-2017-10-01,GDP,gdp,20037.088
-2018-01-01,GDP,gdp,20328.553
-2018-04-01,GDP,gdp,20580.912
-2018-07-01,GDP,gdp,20798.73
-2018-10-01,GDP,gdp,20917.867
-2019-01-01,GDP,gdp,21111.6
-2019-04-01,GDP,gdp,21397.938
-2019-07-01,GDP,gdp,21717.171
-2019-10-01,GDP,gdp,21933.217
-2020-01-01,GDP,gdp,21751.238
-2020-04-01,GDP,gdp,19958.291
-2020-07-01,GDP,gdp,21704.437
-2020-10-01,GDP,gdp,22087.16
-2021-01-01,GDP,gdp,22680.693
-2021-04-01,GDP,gdp,23425.91
-2021-07-01,GDP,gdp,23982.379
-2021-10-01,GDP,gdp,24813.6
-2022-01-01,GDP,gdp,25250.347
-2022-04-01,GDP,gdp,25861.292
-2022-07-01,GDP,gdp,26336.304
-2022-10-01,GDP,gdp,26770.514
-2023-01-01,GDP,gdp,27216.445
-2023-04-01,GDP,gdp,27530.055
-2023-07-01,GDP,gdp,28074.846
-2023-10-01,GDP,gdp,28424.722
-2024-01-01,GDP,gdp,28708.161
-2024-04-01,GDP,gdp,29147.044
-2024-07-01,GDP,gdp,29511.664
-2024-10-01,GDP,gdp,29825.182
-2025-01-01,GDP,gdp,30042.113
-2025-04-01,GDP,gdp,30485.729
-2025-07-01,GDP,gdp,31098.027
-2025-10-01,GDP,gdp,31422.526
-2026-01-01,GDP,gdp,31865.721
-2026-04-01,GDP,gdp,32475.21
+date,series_id,indicator,title,frequency,units,value
+1947-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,243.164
+1947-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,245.968
+1947-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,249.585
+1947-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,259.745
+1948-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,265.742
+1948-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,272.567
+1948-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,279.196
+1948-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,280.366
+1949-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,275.034
+1949-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,271.351
+1949-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,272.889
+1949-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,270.627
+1950-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,280.828
+1950-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,290.383
+1950-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,308.153
+1950-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,319.945
+1951-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,336.0
+1951-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,344.09
+1951-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,351.385
+1951-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,356.178
+1952-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,359.82
+1952-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,361.03
+1952-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,367.701
+1952-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,380.812
+1953-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,387.98
+1953-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,391.749
+1953-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,391.171
+1953-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,385.97
+1954-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,385.345
+1954-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,386.121
+1954-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,390.996
+1954-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,399.734
+1955-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,413.073
+1955-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,421.532
+1955-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,430.221
+1955-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,437.092
+1956-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,439.746
+1956-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,446.01
+1956-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,451.191
+1956-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,460.463
+1957-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,469.779
+1957-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,472.025
+1957-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,479.49
+1957-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,474.864
+1958-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,467.54
+1958-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,471.978
+1958-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,485.841
+1958-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,499.555
+1959-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,510.33
+1959-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,522.653
+1959-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,525.034
+1959-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,528.6
+1960-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,542.648
+1960-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,541.08
+1960-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,545.604
+1960-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,540.197
+1961-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,545.018
+1961-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,555.545
+1961-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,567.664
+1961-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,580.612
+1962-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,594.013
+1962-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,600.366
+1962-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,609.027
+1962-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,612.28
+1963-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,621.672
+1963-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,629.752
+1963-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,644.444
+1963-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,653.938
+1964-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,669.822
+1964-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,678.674
+1964-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,692.031
+1964-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,697.319
+1965-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,717.79
+1965-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,730.191
+1965-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,749.323
+1965-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,771.857
+1966-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,795.734
+1966-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,804.981
+1966-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,819.638
+1966-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,833.302
+1967-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,844.17
+1967-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,848.983
+1967-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,865.233
+1967-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,881.439
+1968-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,909.387
+1968-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,934.344
+1968-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,950.825
+1968-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,968.03
+1969-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,993.337
+1969-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1009.02
+1969-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1029.956
+1969-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1038.147
+1970-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1051.2
+1970-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1067.375
+1970-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1086.059
+1970-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1088.608
+1971-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1135.156
+1971-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1156.271
+1971-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1177.675
+1971-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1190.297
+1972-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1230.609
+1972-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1266.369
+1972-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1290.566
+1972-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1328.904
+1973-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1377.49
+1973-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1413.887
+1973-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1433.838
+1973-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1476.289
+1974-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1491.209
+1974-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1530.056
+1974-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1560.026
+1974-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1599.679
+1975-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1616.116
+1975-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1651.853
+1975-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1709.82
+1975-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1761.831
+1976-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1820.487
+1976-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1852.332
+1976-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1886.558
+1976-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1934.273
+1977-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,1988.648
+1977-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2055.909
+1977-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2118.473
+1977-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2164.27
+1978-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2202.76
+1978-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2331.633
+1978-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2395.053
+1978-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2476.949
+1979-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2526.61
+1979-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2591.247
+1979-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2667.565
+1979-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2723.883
+1980-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2789.842
+1980-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2797.352
+1980-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2856.483
+1980-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,2985.557
+1981-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,3124.206
+1981-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,3162.532
+1981-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,3260.609
+1981-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,3280.818
+1982-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,3274.302
+1982-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,3331.972
+1982-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,3366.322
+1982-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,3402.561
+1983-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,3473.413
+1983-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,3578.848
+1983-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,3689.179
+1983-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,3794.706
+1984-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,3908.054
+1984-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,4009.601
+1984-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,4084.25
+1984-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,4148.551
+1985-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,4230.168
+1985-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,4294.887
+1985-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,4386.773
+1985-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,4444.094
+1986-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,4507.894
+1986-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,4545.34
+1986-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,4607.669
+1986-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,4657.627
+1987-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,4722.156
+1987-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,4806.16
+1987-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,4884.555
+1987-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,5007.994
+1988-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,5073.372
+1988-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,5190.036
+1988-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,5282.835
+1988-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,5399.509
+1989-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,5511.253
+1989-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,5612.463
+1989-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,5695.365
+1989-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,5747.237
+1990-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,5872.701
+1990-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,5960.028
+1990-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,6015.116
+1990-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,6004.733
+1991-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,6035.178
+1991-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,6126.862
+1991-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,6205.937
+1991-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,6264.54
+1992-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,6363.102
+1992-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,6470.763
+1992-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,6566.641
+1992-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,6680.803
+1993-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,6729.459
+1993-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,6808.939
+1993-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,6882.098
+1993-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,7013.738
+1994-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,7115.652
+1994-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,7246.931
+1994-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,7331.075
+1994-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,7455.288
+1995-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,7522.289
+1995-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,7580.997
+1995-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,7683.125
+1995-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,7772.586
+1996-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,7868.468
+1996-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,8032.84
+1996-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,8131.408
+1996-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,8259.771
+1997-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,8362.655
+1997-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,8518.825
+1997-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,8662.823
+1997-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,8765.907
+1998-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,8866.48
+1998-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,8969.699
+1998-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,9121.097
+1998-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,9293.991
+1999-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,9411.682
+1999-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,9526.21
+1999-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,9686.626
+1999-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,9900.169
+2000-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,10002.179
+2000-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,10247.72
+2000-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,10318.165
+2000-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,10435.744
+2001-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,10470.231
+2001-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,10599.0
+2001-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,10598.02
+2001-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,10660.465
+2002-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,10783.5
+2002-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,10887.46
+2002-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,10984.04
+2002-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,11061.433
+2003-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,11174.129
+2003-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,11312.766
+2003-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,11566.669
+2003-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,11772.234
+2004-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,11923.447
+2004-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,12112.815
+2004-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,12305.307
+2004-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,12527.214
+2005-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,12767.286
+2005-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,12922.656
+2005-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,13142.642
+2005-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,13324.204
+2006-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,13599.16
+2006-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,13753.424
+2006-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,13870.188
+2006-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14039.56
+2007-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14215.651
+2007-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14402.082
+2007-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14564.117
+2007-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14715.058
+2008-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14706.538
+2008-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14865.701
+2008-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14898.999
+2008-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14608.209
+2009-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14430.902
+2009-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14381.236
+2009-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14448.882
+2009-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14651.249
+2010-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14764.61
+2010-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,14980.193
+2010-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,15141.607
+2010-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,15309.474
+2011-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,15351.448
+2011-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,15557.539
+2011-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,15647.68
+2011-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,15842.259
+2012-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,16068.805
+2012-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,16207.115
+2012-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,16319.541
+2012-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,16420.419
+2013-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,16648.189
+2013-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,16728.687
+2013-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,16953.838
+2013-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,17192.019
+2014-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,17197.738
+2014-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,17518.508
+2014-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,17804.228
+2014-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,17912.079
+2015-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,18063.529
+2015-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,18279.784
+2015-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,18401.626
+2015-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,18435.137
+2016-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,18525.933
+2016-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,18711.702
+2016-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,18892.639
+2016-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,19089.379
+2017-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,19280.084
+2017-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,19438.643
+2017-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,19692.595
+2017-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,20037.088
+2018-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,20328.553
+2018-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,20580.912
+2018-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,20798.73
+2018-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,20917.867
+2019-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,21111.6
+2019-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,21397.938
+2019-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,21717.171
+2019-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,21933.217
+2020-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,21751.238
+2020-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,19958.291
+2020-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,21704.437
+2020-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,22087.16
+2021-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,22704.65
+2021-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,23456.708
+2021-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,23998.844
+2021-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,24823.19
+2022-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,25259.992
+2022-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,25869.353
+2022-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,26335.374
+2022-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,26774.117
+2023-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,27241.282
+2023-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,27533.925
+2023-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,28064.032
+2023-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,28464.306
+2024-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,28793.191
+2024-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,29232.964
+2024-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,29568.256
+2024-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,29929.552
+2025-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,30171.979
+2025-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,30630.174
+2025-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,31180.493
+2025-10-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,31462.523
+2026-01-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,31906.274
+2026-04-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,32563.03
+2026-07-01,GDP,gdp,Gross Domestic Product,Q,Bil. of $,33056.203

@@ -52,18 +52,18 @@ def main():
         print(f"Loaded data into table 'indicators' in {DB_PATH}")
 
     # Quick santity check: run a real SQL query against what we just loaded
-    check = pd.read_sql(
-       """
-        SELECT indicator, COUNT(*) AS num_rows,
-               MIN(date) AS earliest, MAX(date) AS latest
-        FROM indicators
-        GROUP BY indicator
-        ORDER BY indicator
-        """,
-        conn, 
-    )
-    print("\nSanity check - rows per indicator:")
-    print(check.to_string(index=False))
+        check = pd.read_sql(
+            """
+            SELECT indicator, COUNT(*) AS num_rows,
+                MIN(date) AS earliest, MAX(date) AS latest
+            FROM indicators
+            GROUP BY indicator
+            ORDER BY indicator
+            """,
+            conn, 
+        )
+        print("\nSanity check - rows per indicator:")
+        print(check.to_string(index=False))
 
 if __name__ == "__main__":
     main()
