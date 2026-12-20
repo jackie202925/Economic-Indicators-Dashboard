@@ -51,9 +51,33 @@ Python, pandas, SQL (SQLite), fredapi, python-dotenv
 
 ## Example output
 
-[Paste a short chunk of your analysis.py output here, in a code block, and
-say what it shows, e.g. "Inflation and the real fed funds rate as of
-November 2026."]
+CPI year-over-year inflation (%) (latest 5 rows)
+      date     cpi  inflation_yoy_pct
+2026-07-01 332.813               3.54
+2026-08-01 334.131               3.71
+2026-09-01 336.298               4.02
+2026-10-01 337.476               4.08
+2026-11-01 337.196               3.73
+
+GDP growth, quarter over quarter (%) (latest 5 rows)
+      date       gdp  gdp_growth_qoq_pct
+2025-07-01 31180.493                1.80
+2025-10-01 31462.523                0.90
+2026-01-01 31906.274                1.41
+2026-04-01 32563.030                2.06
+2026-07-01 33056.203                1.51
+
+Real federal funds rate (%) (latest 5 rows)
+      date  fed_funds_rate  inflation_yoy_pct  real_fed_funds_rate
+2026-07-01            3.63               3.54                 0.09
+2026-08-01            3.63               3.71                -0.08
+2026-09-01            3.75               4.02                -0.27
+2026-10-01            3.88               4.08                -0.20
+2026-11-01            3.88               3.73                 0.15
+
+Correlation between inflation and unemployment (946 months): 0.05
+(Correlation measures how two series move together; it does not
+ show that one causes the other.)
 
 ## Design decisions and limitations
 
