@@ -44,7 +44,7 @@ ORDER BY date
 
 # 3. Real Interest Rate
 REAL_RATE_SQL = """
-WITH AS (
+WITH inflation AS (
     SELECT
         date,
         (value / LAG(value, 12) OVER (ORDER BY date) - 1) * 100 AS inflation_yoy_pct
@@ -55,7 +55,7 @@ SELECT
     f.date,
     f.value AS fed_funds_rate,
     ROUND(i.inflation_yoy_pct, 2) AS inflation_yoy_pct,
-    ROUND(f.value - 1.inflation_yoy_pct, 2) AS real_fed_funds_rate
+    ROUND(f.value - i.inflation_yoy_pct, 2) AS real_fed_funds_rate
 FROM indicators AS f
 JOIN inflation AS i ON f.date = i.date
 WHERE f.indicator = 'fed_funds_rate'
