@@ -91,7 +91,7 @@ def main():
         # The first 12 months of CPI (and first GDP quarter) have nothing to
         # compare against, so their growth values are empty. Drop them.
         inflation = inflation.dropna(subset=["inflation_yoy_pct"])
-        gdp_growth = inflation.dropna(subset=["gdp_growth_qoq_pct"])
+        gdp_growth = gdp_growth.dropna(subset=["gdp_growth_qoq_pct"])
 
         # Save the results as tables for the dashboard to use
         inflation.to_sql("cpi_inflation", conn, if_exists="repalce", index=False)
