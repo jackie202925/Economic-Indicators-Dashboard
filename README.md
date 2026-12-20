@@ -51,33 +51,32 @@ Python, pandas, SQL (SQLite), fredapi, python-dotenv
 
 ## Example output
 
-CPI year-over-year inflation (%) (latest 5 rows)
-      date     cpi  inflation_yoy_pct
-2026-07-01 332.813               3.54
-2026-08-01 334.131               3.71
-2026-09-01 336.298               4.02
-2026-10-01 337.476               4.08
-2026-11-01 337.196               3.73
+Latest results from `analysis.py` (data through November 2026):
 
-GDP growth, quarter over quarter (%) (latest 5 rows)
-      date       gdp  gdp_growth_qoq_pct
-2025-07-01 31180.493                1.80
-2025-10-01 31462.523                0.90
-2026-01-01 31906.274                1.41
-2026-04-01 32563.030                2.06
-2026-07-01 33056.203                1.51
+**Inflation and interest rates**
 
-Real federal funds rate (%) (latest 5 rows)
-      date  fed_funds_rate  inflation_yoy_pct  real_fed_funds_rate
-2026-07-01            3.63               3.54                 0.09
-2026-08-01            3.63               3.71                -0.08
-2026-09-01            3.75               4.02                -0.27
-2026-10-01            3.88               4.08                -0.20
-2026-11-01            3.88               3.73                 0.15
+| Month | CPI | Inflation (YoY %) | Fed funds rate (%) | Real fed funds rate (%) |
+|---|---|---|---|---|
+| Jul 2026 | 332.813 | 3.54 | 3.63 | 0.09 |
+| Aug 2026 | 334.131 | 3.71 | 3.63 | -0.08 |
+| Sep 2026 | 336.298 | 4.02 | 3.75 | -0.27 |
+| Oct 2026 | 337.476 | 4.08 | 3.88 | -0.20 |
+| Nov 2026 | 337.196 | 3.73 | 3.88 | 0.15 |
 
-Correlation between inflation and unemployment (946 months): 0.05
-(Correlation measures how two series move together; it does not
- show that one causes the other.)
+**GDP growth (nominal)**
+
+| Quarter | GDP ($B) | QoQ growth (%) |
+|---|---|---|
+| Q3 2025 | 31,180.5 | 1.80 |
+| Q4 2025 | 31,462.5 | 0.90 |
+| Q1 2026 | 31,906.3 | 1.41 |
+| Q2 2026 | 32,563.0 | 2.06 |
+| Q3 2026 | 33,056.2 | 1.51 |
+
+**Inflation vs. unemployment:** correlation of 0.05 across 946 months,
+essentially no linear relationship over the full history. Correlation
+measures how two series move together; it does not show that one causes
+the other.
 
 ## Design decisions and limitations
 
