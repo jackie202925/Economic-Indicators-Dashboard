@@ -94,9 +94,9 @@ def main():
         gdp_growth = gdp_growth.dropna(subset=["gdp_growth_qoq_pct"])
 
         # Save the results as tables for the dashboard to use
-        inflation.to_sql("cpi_inflation", conn, if_exists="repalce", index=False)
-        gdp_growth.to_sql("gdp_growth", conn, if_exists="repalce", index=False)
-        real_rate.to_sql("real_fed_funds_rate", conn, if_exists="repalce", index=False)
+        inflation.to_sql("cpi_inflation", conn, if_exists="replace", index=False)
+        gdp_growth.to_sql("gdp_growth", conn, if_exists="replace", index=False)
+        real_rate.to_sql("real_fed_funds_rate", conn, if_exists="replace", index=False)
         conn.commit()
 
     show_latest("CPI year-over-year inflation (%)", inflation)
