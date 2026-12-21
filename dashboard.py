@@ -70,3 +70,67 @@ start, end = pd.Timestamp(start_date), pd.Timestamp(end_date)
 inflation_view = inflation.loc[start:end]
 gdp_view = gdp_growth.loc[start:end]
 real_view = real_rate.loc[start:end]
+
+st.sidebar.caption(
+    "Data: FRED, Federal Reserve Bank of St. Louis. "
+    "This product uses the FRED API but is not endorsed or certified by the "
+    "Federal Reserve Bank of St. Louis."
+)
+
+# Header and Latest Values
+st.title("U.S. Economic Indicators Dashboard")
+st.caption(
+    f"Latest data: {inflation.index.max():%B %Y}. "
+    "Use the sidebar to change the date range."
+)
+
+col1, col2, col3, col4 = st.columns(4)
+show_metric(col1, "Inflation (YoY)", inflation["inflation_yoy_pct"])
+show_metric(col2, "Fed funds rate", real_rate["fed_funds_rate"])
+show_metric(col3, "Real fed funds rate", real_rate["real_fed_funds_rate"])
+show_metric(col4, "GDP growth (QoQ, nominal)", gdp_growth["gdp_growth_qoq,pct"])
+
+# Charts
+left, right = st.columns(2)
+
+with left:
+    st.subheader("Inflation (year over year, %)")
+    st.line_chart(inflation_view["inflation_yoy_pct"])
+
+with right:
+    st.subheader("GDP growth (quarter over quarter, %)")
+    st.bar_chart("gdp_growth_qoq_pct")
+
+st.subheader("Federal funds rate vs. inflation (%)")
+st.line_chart(
+    real_view[["fed_funds_rate", "inflation_yoy_pct", "real_fed_funds_rate"]]
+)
+st.caption(
+    "The real rate is the fed funds rate minus trailing 12-month inflation. "
+    "When it is negative, borrowing costs are below inflation"
+)
+
+# Rolling correlation
+st.subheader("Inflation vs. unemployment: rolling 10-year correlation")
+joined = inflation[["inflation_yoy_pct"]].join(unemployment, how="inner")
+rolling = (
+    joined["inflation_yoy_pct"].rolling(120).corr(joined["unemployment_rate"]).dropna()
+)
+if rolling.empty:
+    st.info("Not enough history yet to compute a 10-year rolling correlation.")
+else:
+    st.line_chart(rolling.loc[start:end].rename("rolling_correlation"))
+    st.caption(
+        "Each point is the correlation over the previous 120 months. "
+        "The sign changes across eras, which is why the full-history "
+        "correlation is close to zero. "
+    )
+
+# Raw Data
+with st.expander("Show data tables"):
+    st.write("Inflation")
+    st.dataframe(inflation_view)
+    st.write("GDP growth")
+    st.dataframe(gdp_view)
+    st.write("Real federal funds rate")
+    st.dataframe(real_view)
