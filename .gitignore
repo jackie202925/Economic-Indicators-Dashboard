@@ -8,4 +8,4 @@ fred_data/
 __pycache__/
 *.pyc
 .venv/
-venv/
+venv/.DS_Store
