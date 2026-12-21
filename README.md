@@ -1,109 +1,92 @@
-# Economic Indicators Pipeline
+# U.S. Economic Indicators Pipeline & Dashboard
 
-A Python and SQL pipeline that pulls key U.S. economic indicators from the
-FRED API, stores them in a SQLite database, and computes inflation, growth,
-and interest-rate metrics. [Dashboard coming soon.]
+An end-to-end data pipeline and interactive dashboard for exploring U.S. economic trends using data from the Federal Reserve Economic Data (FRED) API.
 
-## What it does
+## Overview
 
-1. **Fetch:** downloads five series from FRED (CPI, unemployment rate, GDP,
-   federal funds rate, industrial production) and saves them as CSVs.
-2. **Load:** validates the data (required columns, numeric values, no
-   duplicates) and loads it into SQLite with an index on indicator and date.
-3. **Analyze:** uses SQL window functions and CTEs to calculate:
-   - CPI year-over-year inflation
-   - GDP quarter-over-quarter growth
-   - The real federal funds rate (fed funds rate minus inflation)
-   - The correlation between inflation and unemployment
+This project collects, validates, processes, and visualizes key U.S. economic indicators. It combines Python, pandas, and SQL to transform raw economic data into meaningful metrics, with a Streamlit dashboard for interactive exploration.
 
-```
-FRED API --> fetch_fred_data.py --> CSV files --> load_to_sql.py --> SQLite --> analysis.py --> result tables
-```
+**Key indicators:**
+- Consumer Price Index (CPI)
+- Unemployment Rate
+- Gross Domestic Product (GDP)
+- Federal Funds Rate
+- Industrial Production
 
-## Tech stack
+## Features
 
-Python, pandas, SQL (SQLite), fredapi, python-dotenv
+- **Automated Data Collection:** Retrieves economic time-series data from the FRED API and exports it to CSV files.
+- **Data Validation & Storage:** Validates incoming data and loads it into a SQLite database with indexing and duplicate protection.
+- **SQL Analytics:** Uses Common Table Expressions (CTEs) and window functions to calculate:
+  - Year-over-year inflation
+  - GDP growth
+  - Real federal funds rate
+  - Inflation and unemployment correlation
+- **Interactive Dashboard:** Streamlit dashboard featuring date-range filtering, headline economic metrics, historical charts, and rolling 10-year correlation analysis.
+- **Secure Configuration:** Keeps API credentials outside version control using environment variables and `.gitignore`.
 
-## Setup
+## Technology Stack
 
-1. Clone the repo and enter the folder:
-   ```
-   git clone https://github.com/jackie202925/FRED-API.git
-   cd FRED-API
-   ```
-2. Create a virtual environment and install dependencies:
-   ```
-   python3 -m venv .venv
-   source .venv/bin/activate
-   pip install -r requirements.txt
-   ```
-3. Get a free API key from [FRED](https://fred.stlouisfed.org) and create a
-   `.env` file containing:
-   ```
-   FRED_API_KEY=your_key_here
-   ```
-4. Run the pipeline in order:
-   ```
-   python3 fetch_fred_data.py
-   python3 load_to_sql.py
-   python3 analysis.py
-   ```
+- Python
+- pandas
+- SQL (SQLite)
+- FRED API (`fredapi`)
+- Streamlit
 
-## Example output
+## Pipeline Architecture
 
-Latest results from `analysis.py` (data through November 2026):
+FRED API → Data Extraction → CSV Files → Data Validation → SQLite Database → SQL Analysis → Streamlit Dashboard
 
-**Inflation and interest rates**
+## Getting Started
 
-| Month | CPI | Inflation (YoY %) | Fed funds rate (%) | Real fed funds rate (%) |
-|---|---|---|---|---|
-| Jul 2026 | 332.813 | 3.54 | 3.63 | 0.09 |
-| Aug 2026 | 334.131 | 3.71 | 3.63 | -0.08 |
-| Sep 2026 | 336.298 | 4.02 | 3.75 | -0.27 |
-| Oct 2026 | 337.476 | 4.08 | 3.88 | -0.20 |
-| Nov 2026 | 337.196 | 3.73 | 3.88 | 0.15 |
+### 1. Clone the repository
 
-**GDP growth (nominal)**
-
-| Quarter | GDP ($B) | QoQ growth (%) |
-|---|---|---|
-| Q3 2025 | 31,180.5 | 1.80 |
-| Q4 2025 | 31,462.5 | 0.90 |
-| Q1 2026 | 31,906.3 | 1.41 |
-| Q2 2026 | 32,563.0 | 2.06 |
-| Q3 2026 | 33,056.2 | 1.51 |
-
-**Inflation vs. unemployment:** correlation of 0.05 across 946 months,
-essentially no linear relationship over the full history. Correlation
-measures how two series move together; it does not show that one causes
-the other.
-
-## Design decisions and limitations
-
-- **Missing values** from FRED are dropped during fetch and noted in the load step.
-- **The GDP series is nominal**, so its growth includes inflation. [Real GDP
-  (GDPC1) is on the roadmap.]
-- **The real rate uses trailing 12-month inflation**, not expected inflation.
-- **Correlation does not imply causation**, and the inflation/unemployment
-  relationship changes across eras.
-
-## Roadmap
-
-- [ ] Streamlit dashboard with date range filtering
-- [ ] Add real GDP and the 10-year Treasury yield curve spread
-- [ ] Rolling correlations by decade
-- [ ] [Simple forecasting model]
-
-## Project structure
-
-```
-fetch_fred_data.py   pulls data from FRED into CSVs
-load_to_sql.py       validates and loads data into SQLite
-analysis.py          computes metrics and saves result tables
-requirements.txt     Python dependencies
+```bash
+git clone https://github.com/jackie202925/FRED-API.git
+cd FRED-API
 ```
 
-## Data source
+### 2. Set up the environment
 
-This product uses the FRED® API but is not endorsed or certified by the
-Federal Reserve Bank of St. Louis.
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+### 3. Configure your API key
+
+Obtain an API key from [FRED](https://fred.stlouisfed.org/docs/api/api_key.html).
+
+Create a `.env` file in the project root:
+
+```env
+FRED_API_KEY=your_api_key_here
+```
+
+### 4. Run the data pipeline
+
+```bash
+python fetch_fred_data.py
+python load_to_sql.py
+python analysis.py
+```
+
+### 5. Launch the dashboard
+
+```bash
+streamlit run dashboard.py
+```
+
+## Future Improvements
+
+- Incorporate real GDP to distinguish nominal and inflation-adjusted economic growth.
+- Add the 10-year Treasury yield and yield-curve recession indicators.
+- Expand interactive visualizations using Plotly.
+- Improve historical economic trend analysis.
+
+## Data Source
+
+Data provided by the [Federal Reserve Economic Data (FRED)](https://fred.stlouisfed.org/).
+
+This project uses the FRED API and is not endorsed or certified by the Federal Reserve Bank of St. Louis.
