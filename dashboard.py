@@ -59,7 +59,7 @@ min_date = inflation.index.min().date()
 max_date = inflation.index.max().date()
 default_start = max(min_date, (inflation.index.max() - pd.DateOffset(years=20)).date())
 
-start_date, end_date = st.siderbar.slider(
+start_date, end_date = st.sidebar.slider(
     "Date range",
     min_value=min_date,
     max_value=max_date,
@@ -88,7 +88,7 @@ col1, col2, col3, col4 = st.columns(4)
 show_metric(col1, "Inflation (YoY)", inflation["inflation_yoy_pct"])
 show_metric(col2, "Fed funds rate", real_rate["fed_funds_rate"])
 show_metric(col3, "Real fed funds rate", real_rate["real_fed_funds_rate"])
-show_metric(col4, "GDP growth (QoQ, nominal)", gdp_growth["gdp_growth_qoq,pct"])
+show_metric(col4, "GDP growth (QoQ, nominal)", gdp_growth["gdp_growth_qoq_pct"])
 
 # Charts
 left, right = st.columns(2)
@@ -99,7 +99,7 @@ with left:
 
 with right:
     st.subheader("GDP growth (quarter over quarter, %)")
-    st.bar_chart("gdp_growth_qoq_pct")
+    st.bar_chart(gdp_view["gdp_growth_qoq_pct"])
 
 st.subheader("Federal funds rate vs. inflation (%)")
 st.line_chart(
