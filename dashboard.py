@@ -27,7 +27,7 @@ def load_table(table_name):
 def load_unemployment():
     """Unemployment comes from the raw indicators table."""
     with closing(sqlite3.connect(DB_PATH)) as conn:
-        df = pd.real_sql(
+        df = pd.read_sql(
             "SELECT date, value AS unemployment_rate "
             "FROM indicators WHERE indicator = 'unemployment_rate'", conn,
         )
