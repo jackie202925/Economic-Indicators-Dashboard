@@ -19,7 +19,7 @@ st.set_page_config(page_title="Economic Indicators Dashboard", layout="wide")
 def load_table(table_name):
     """Read one of the result tables, with the date column as the index."""
     with closing(sqlite3.connect(DB_PATH)) as conn:
-        df = pd.real_sql(f"SELECT * FROM {table_name}", conn)
+        df = pd.read_sql(f"SELECT * FROM {table_name}", conn)
     df["date"] = pd.to_datetime(df["date"])
     return df.set_index("date")
 
